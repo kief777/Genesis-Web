@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <link rel="icon" href="images/logo.jpg" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Servicio de catering premium para bodas, eventos corporativos y celebraciones privadas."
+    />
+    <meta
+      name="keywords"
+      content="catering, eventos, buffet, bodas, catering premium, coffee break"
+    />
+    <meta name="author" content="Genesis Catering & Events" />
+    <title>Genesis Catering & Events</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        font-family: "Poppins", sans-serif;
+        scroll-behavior: smooth;
+      }
+      body {
+        background: #0b0b0b;
+        color: white;
+        overflow-x: hidden;
+      }
+      .hero-bg {
+        background:
+          linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.55)),
+          url("images/fondo.jpg");
+        background-size: cover;
+        background-position: center;
+      }
+      .glass {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .gold {
+        color: #d4af37;
+      }
+      .btn-gold {
+        background: linear-gradient(135deg, #d4af37, #f5d76e);
+        color: black;
+        transition: 0.4s ease;
+      }
+      .btn-gold:hover {
+        transform: translateY(-4px) scale(1.02);
+        box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4);
+      }
+      .card-hover {
+        transition: 0.4s ease;
+      }
+      .card-hover:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 50px rgba(255, 255, 255, 0.08);
+      }
+      .floating {
+        animation: float 4s ease-in-out infinite;
+      }
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+      .gradient-text {
+        background: linear-gradient(to right, #ffffff, #d4af37);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .whatsapp {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 999;
+      }
+      .section-line {
+        width: 100px;
+        height: 4px;
+        background: #d4af37;
+        margin-top: 10px;
+        border-radius: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="fixed w-full top-0 z-50 glass">
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-2xl font-bold gold">GENESIS CATERING</h1>
+        <nav class="hidden md:flex gap-8 text-sm">
+          <a href="#servicios" class="hover:text-yellow-400 transition"
+            >Servicios</a
+          >
+          <a href="#galeria" class="hover:text-yellow-400 transition"
+            >Galería</a
+          >
+          <a href="#eventos" class="hover:text-yellow-400 transition"
+            >Eventos</a
+          >
+          <a href="#contacto" class="hover:text-yellow-400 transition"
+            >Contacto</a
+          >
+        </nav>
+        <a
+          href="https://wa.me/51951426646"
+          target="_blank"
+          class="btn-gold px-5 py-2 rounded-full font-semibold hidden md:block"
+        >
+          Cotizar Evento
+        </a>
+      </div>
+    </header>
+    <!-- HERO -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+      <div
+        class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-10 items-center"
+      >
+        <div>
+          <p class="uppercase tracking-[5px] text-yellow-400 mb-4">
+            Servicios de Catering para Eventos
+          </p>
+          <h2
+            class="text-5xl md:text-7xl font-extrabold leading-tight mb-6 gradient-text"
+          >
+            Experiencias Gastronómicas de Alto Nivel
+          </h2>
+          <p class="text-gray-300 text-lg mb-8 leading-relaxed max-w-xl">
+            Creamos momentos inolvidables con catering elegante, atención
+            profesional y una experiencia culinaria diseñada para impresionar.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a
+              href="https://wa.me/51951426646"
+              target="_blank"
+              class="btn-gold px-8 py-4 rounded-full font-bold text-lg"
+            >
+              Solicitar Cotización
+            </a>
+            <a
+              href="#servicios"
+              class="border border-white/20 px-8 py-4 rounded-full hover:bg-white hover:text-black transition text-lg"
+            >
+              Ver Servicios
+            </a>
+          </div>
+          <div class="grid grid-cols-3 gap-6 mt-14">
+            <div>
+              <h3 class="text-4xl font-bold gold">+200</h3>
+              <p class="text-gray-400">Eventos realizados</p>
+            </div>
+            <div>
+              <h3 class="text-4xl font-bold gold">98%</h3>
+              <p class="text-gray-400">Clientes satisfechos</p>
+            </div>
+            <div>
+              <h3 class="text-4xl font-bold gold">24/7</h3>
+              <p class="text-gray-400">Atención personalizada</p>
+            </div>
+          </div>
+        </div>
+        <div class="relative floating">
+          <img
+            src="images/logo.jpg"
+            class="rounded-[40px] shadow-2xl border border-white/10"
+            alt="Catering Premium"
+          />
+        </div>
+      </div>
+    </section>
+    <!-- SERVICIOS -->
+    <section id="servicios" class="py-28 px-6">
+      <div class="max-w-7xl mx-auto text-center mb-20">
+        <h2 class="text-5xl font-bold">Nuestros Servicios</h2>
+        <div class="section-line mx-auto"></div>
+        <p class="text-gray-400 mt-6 max-w-2xl mx-auto">
+          Diseñamos experiencias únicas para todo tipo de celebraciones y
+          eventos corporativos.
+        </p>
+      </div>
+      <div class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="text-5xl mb-6">🎉</div>
+          <h3 class="text-2xl font-bold mb-4">Eventos Privados</h3>
+          <p class="text-gray-400">
+            Celebraciones exclusivas con atención premium y menú personalizado.
+          </p>
+        </div>
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="text-5xl mb-6">💍</div>
+          <h3 class="text-2xl font-bold mb-4">Bodas</h3>
+          <p class="text-gray-400">
+            Creamos una experiencia inolvidable para el día más importante.
+          </p>
+        </div>
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="text-5xl mb-6">🏢</div>
+          <h3 class="text-2xl font-bold mb-4">Corporativo</h3>
+          <p class="text-gray-400">
+            Coffee breaks, reuniones ejecutivas y eventos empresariales.
+          </p>
+        </div>
+        <div class="glass rounded-3xl p-8 card-hover">
+          <div class="text-5xl mb-6">🍽️</div>
+          <h3 class="text-2xl font-bold mb-4">Buffet Premium</h3>
+          <p class="text-gray-400">
+            Menús elegantes preparados con ingredientes de alta calidad.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMBOS DÍA DEL PADRE -->
+    <section class="py-28 px-6 bg-white/5">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-20">
+          <h2 class="text-5xl font-bold">Algunos de Nuestros Combos</h2>
+          <div class="section-line mx-auto"></div>
+
+          <p class="text-gray-400 mt-6 max-w-2xl mx-auto">
+            Descarga nuestros paquetes exclusivos y celebra el Día del Padre con
+            una experiencia inolvidable.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- PDF 1 -->
+          <div class="glass rounded-3xl p-8 card-hover text-center">
+            <div class="text-6xl mb-6">🎩</div>
+
+            <h3 class="text-2xl font-bold mb-4">Combo Dia del Padre</h3>
+
+            <p class="text-gray-400 mb-6">
+              Diseñado para crear momentos inolvidables en familia durante el
+              Día del Padre.
+            </p>
+
+            <a
+              href="pdfs/combodiadelpadre.pdf"
+              target="_blank"
+              class="btn-gold px-6 py-3 rounded-full font-bold inline-block"
+            >
+              Ver PDF
+            </a>
+          </div>
+
+          <!-- PDF 2 -->
+          <div class="glass rounded-3xl p-8 card-hover text-center">
+            <div class="text-6xl mb-6">🥪</div>
+
+            <h3 class="text-2xl font-bold mb-4">Combo Mix Bocaditos</h3>
+
+            <p class="text-gray-400 mb-6">
+              Exquisitos bocaditos preparados para disfrutar momentos únicos en
+              familia.
+            </p>
+
+            <a
+              href="pdfs/cartabocaditos.pdf"
+              target="_blank"
+              class="btn-gold px-6 py-3 rounded-full font-bold inline-block"
+            >
+              Ver PDF
+            </a>
+          </div>
+
+          <!-- PDF 3 -->
+          <div class="glass rounded-3xl p-8 card-hover text-center">
+            <div class="text-6xl mb-6">🥩</div>
+
+            <h3 class="text-2xl font-bold mb-4">Carta Premium</h3>
+
+            <p class="text-gray-400 mb-6">
+              Deliciosa comida criolla preparada especialmente para compartir en
+              familia y celebrar a lo grande.
+            </p>
+
+            <a
+              href="pdfs/Propuestadecarta.pdf"
+              target="_blank"
+              class="btn-gold px-6 py-3 rounded-full font-bold inline-block"
+            >
+              Ver PDF
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="py-28 px-6 bg-white/5">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-20">
+          <h2 class="text-5xl font-bold">Galería "Genesis y Eventos"</h2>
+          <div class="section-line mx-auto"></div>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <img
+            src="images/galeria1.jpg"
+            class="rounded-3xl h-80 w-full object-cover hover:scale-105 transition duration-500"
+            alt="Evento"
+          />
+          <img
+            src="images/galeria2.jpg"
+            class="rounded-3xl h-80 w-full object-cover hover:scale-105 transition duration-500"
+            alt="Buffet"
+          />
+          <img
+            src="images/galeria3.jpg"
+            class="rounded-3xl h-80 w-full object-cover hover:scale-105 transition duration-500"
+            alt="Catering"
+          />
+        </div>
+      </div>
+    </section>
+    <!-- CTA -->
+    <section id="eventos" class="py-32 px-6">
+      <div class="max-w-5xl mx-auto glass rounded-[40px] p-14 text-center">
+        <h2 class="text-5xl font-bold mb-6 leading-tight">
+          Haz que tu evento se vea <span class="gold">inolvidable</span>
+        </h2>
+        <p class="text-gray-300 text-lg mb-10 max-w-3xl mx-auto">
+          Nuestro equipo transforma eventos comunes en experiencias
+          extraordinarias con una presentación elegante y un servicio impecable.
+        </p>
+        <a
+          href="https://wa.me/51951426646"
+          target="_blank"
+          class="btn-gold px-10 py-5 rounded-full font-bold text-xl inline-block"
+        >
+          Reservar por WhatsApp
+        </a>
+      </div>
+    </section>
+    <!-- TESTIMONIOS -->
+    <section class="py-28 px-6 bg-white/5">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-20">
+          <h2 class="text-5xl font-bold">Lo que dicen nuestros clientes</h2>
+          <div class="section-line mx-auto"></div>
+        </div>
+        <div class="grid lg:grid-cols-3 gap-8">
+          <div class="glass rounded-3xl p-8 card-hover">
+            <p class="text-gray-300 mb-6">
+              “La presentación, atención y calidad del servicio fue increíble.
+              Todos quedaron impresionados.”
+            </p>
+            <h4 class="font-bold gold">María Fernández</h4>
+          </div>
+          <div class="glass rounded-3xl p-8 card-hover">
+            <p class="text-gray-300 mb-6">
+              “Profesionales desde el primer contacto. Nuestro evento
+              corporativo fue un éxito.”
+            </p>
+            <h4 class="font-bold gold">Carlos Mendoza</h4>
+          </div>
+          <div class="glass rounded-3xl p-8 card-hover">
+            <p class="text-gray-300 mb-6">
+              “El mejor servicio de catering que hemos contratado. Elegancia y
+              sabor premium.”
+            </p>
+            <h4 class="font-bold gold">Andrea Rojas</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CONTACTO -->
+    <section id="contacto" class="py-28 px-6">
+      <div class="max-w-5xl mx-auto text-center">
+        <h2 class="text-5xl font-bold mb-6">¿Listo para tu próximo evento?</h2>
+        <p class="text-gray-400 mb-10 text-lg">
+          Cotiza hoy mismo y lleva tu celebración al siguiente nivel.
+        </p>
+        <a
+          href="https://wa.me/5195142646"
+          target="_blank"
+          class="btn-gold px-10 py-5 rounded-full font-bold text-xl inline-block"
+        >
+          Contactar Ahora
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer
+      class="border-t border-white/10 py-8 px-6 text-center text-gray-500"
+    >
+      © 2026 Genesis Catering & Events — Todos los derechos reservados.
+    </footer>
+    <!-- SOCIAL FLOAT -->
+    <div class="fixed bottom-5 right-5 z-[999] flex flex-col gap-4">
+      <!-- INSTAGRAM -->
+      <a href="https://www.instagram.com/genesisyeventos_/" target="_blank">
+        <div
+          class="bg-gradient-to-tr from-pink-500 via-red-500 to-yellow-500 hover:scale-110 transition w-16 h-16 rounded-full flex items-center justify-center shadow-2xl text-3xl"
+        >
+          📸
+        </div>
+      </a>
+
+      <!-- WHATSAPP -->
+      <a href="https://wa.me/51951426646" target="_blank">
+        <div
+          class="bg-green-500 hover:scale-110 transition w-16 h-16 rounded-full flex items-center justify-center shadow-2xl text-3xl"
+        >
+          💬
+        </div>
+      </a>
+    </div>
+    <script>
+      ScrollReveal().reveal("section", {
+        duration: 1200,
+        distance: "80px",
+        origin: "bottom",
+        reset: false,
+      });
+      ScrollReveal().reveal(".card-hover", { duration: 1000, interval: 200 });
+    </script>
+  </body>
+</html>
